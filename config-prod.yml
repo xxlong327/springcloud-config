@@ -1,0 +1,9 @@
+server:
+  port: 8003
+
+spring:
+  application:
+    name: config-client-prod
+
+env: prod
+info: "this is prod environment"

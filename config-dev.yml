@@ -1,0 +1,9 @@
+server:
+  port: 8001
+
+spring:
+  application:
+    name: config-client-dev
+
+env: dev
+info: "this is dev environment"

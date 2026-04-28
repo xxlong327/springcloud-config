@@ -1,0 +1,9 @@
+server:
+  port: 8002
+
+spring:
+  application:
+    name: config-client-test
+
+env: test
+info: "this is test environment"
